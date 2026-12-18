@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e27"/><stop offset="1" stop-color="#1a0b3b"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"><animate attributeName="stop-color" values="#00f0ff;#ff2bd6;#00f0ff" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ff2bd6"><animate attributeName="stop-color" values="#ff2bd6;#00f0ff;#ff2bd6" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity=".12"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 40" dur="3s" repeatCount="indefinite"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="r"><rect width="1000" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1000" height="260" fill="url(#bg)"/><rect width="1000" height="260" fill="url(#grid)"/>
+<circle cx="860" cy="60" r="90" fill="#ff2bd6" opacity=".15"><animate attributeName="r" values="80;110;80" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="220" r="80" fill="#00f0ff" opacity=".12"><animate attributeName="r" values="70;100;70" dur="4s" repeatCount="indefinite"/></circle>
+<text x="500" y="125" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="800" fill="url(#tx)" filter="url(#glow)">DINA CHARFI<animate attributeName="opacity" values="1;1;.85;1;1;.9;1" dur="3s" repeatCount="indefinite"/></text>
+<text x="500" y="170" text-anchor="middle" font-family="Consolas,monospace" font-size="22" fill="#9ffcff">AI Engineering Student · Full-stack Developer · Creative Designer</text>
+<text x="500" y="208" text-anchor="middle" font-family="Consolas,monospace" font-size="16" fill="#ff7ae8">&gt; booting profile<tspan>...<animate attributeName="opacity" values="0;1;0" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+<rect x="0" y="0" width="1000" height="3" fill="#00f0ff" opacity=".6"><animate attributeName="y" values="0;260;0" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="1" y="1" width="998" height="258" rx="18" fill="none" stroke="url(#tx)" stroke-width="2"/>
+</svg>
