@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Consolas,monospace">
-<defs><clipPath id="c"><rect width="1000" height="300" rx="16"/></clipPath>
-<linearGradient id="sc" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#00f0ff" stop-opacity=".5"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" font-family="Georgia,'Times New Roman',serif">
+<defs><clipPath id="c"><rect width="1000" height="320" rx="26"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff5fa"/><stop offset="1" stop-color="#f6e8ff"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#ffb3d1" stop-opacity="0"/><stop offset=".5" stop-color="#ff8fb8" stop-opacity=".45"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient></defs>
 <g clip-path="url(#c)">
-<rect width="1000" height="300" fill="#0a0e27"/>
-<text x="30" y="42" fill="#00f0ff" font-size="20" font-weight="bold">▌PROFILE SCAN — Dina0charfi</text>
-<text x="30" y="68" fill="#6b7bb5" font-size="13">status: <tspan fill="#39ff14">ONLINE</tspan> · open to work · Ben Arous, TN · ESPRIT 4th year</text>
-<g font-size="15" fill="#d8e0ff">
-<text x="30" y="110">REPOS</text><text x="30" y="145" font-size="34" fill="#ff2bd6" font-weight="bold">12</text>
-<text x="170" y="110">FOLLOWERS</text><text x="170" y="145" font-size="34" fill="#ff2bd6" font-weight="bold">4</text>
-<text x="330" y="110">FOLLOWING</text><text x="330" y="145" font-size="34" fill="#ff2bd6" font-weight="bold">5</text>
-<text x="490" y="110">SINCE</text><text x="490" y="145" font-size="34" fill="#ff2bd6" font-weight="bold">2024</text></g>
-<text x="30" y="195" fill="#00f0ff" font-size="14">LANGUAGE SIGNATURE</text>
-<g font-size="13" fill="#d8e0ff">
-<text x="30" y="222">JavaScript</text><rect x="130" y="212" width="300" height="10" rx="5" fill="#1b2150"/><rect x="130" y="212" width="0" height="10" rx="5" fill="#f7df1e"><animate attributeName="width" from="0" to="240" dur="1.6s" fill="freeze"/></rect>
-<text x="30" y="245">HTML</text><rect x="130" y="235" width="300" height="10" rx="5" fill="#1b2150"/><rect x="130" y="235" width="0" height="10" rx="5" fill="#ff5722"><animate attributeName="width" from="0" to="200" dur="1.8s" fill="freeze"/></rect>
-<text x="30" y="268">Python</text><rect x="130" y="258" width="300" height="10" rx="5" fill="#1b2150"/><rect x="130" y="258" width="0" height="10" rx="5" fill="#3d8bff"><animate attributeName="width" from="0" to="130" dur="2s" fill="freeze"/></rect>
-<text x="30" y="291">TypeScript</text></g>
-<g transform="translate(560,190)" font-size="13" fill="#9ffcff"><text y="0" fill="#00f0ff" font-size="14">FEATURED TARGETS</text>
-<text y="28">▸ Petoria</text><text y="52">▸ ScaleUp</text><text y="76">▸ Gaia — live on Vercel</text><text y="100">▸ CyberAware — phishing &amp; password security</text></g>
-<g transform="translate(850,60)"><circle r="40" fill="none" stroke="#00f0ff" stroke-width="2"/><circle r="26" fill="none" stroke="#ff2bd6" stroke-dasharray="6 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></circle><circle r="5" fill="#39ff14"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle></g>
-<rect y="0" width="1000" height="40" fill="url(#sc)"><animate attributeName="y" values="-40;300;-40" dur="4s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="320" fill="url(#bg)"/>
+<text x="32" y="46" fill="#d6246e" font-size="24" font-style="italic" font-weight="bold">✿ About me · Dina0charfi</text>
+<text x="32" y="74" fill="#9a5a82" font-size="14">status: <tspan fill="#e0489a" font-weight="bold">online ♡</tspan> · open to work · Ben Arous, Tunisia · ESPRIT, 4th year</text>
+<g font-size="14" fill="#8a3a6b">
+<rect x="30" y="94" width="130" height="64" rx="16" fill="#ffe0ee"/><text x="95" y="116" text-anchor="middle">repos</text><text x="95" y="148" text-anchor="middle" font-size="28" font-weight="bold" fill="#e0489a">12</text>
+<rect x="175" y="94" width="130" height="64" rx="16" fill="#f1e1ff"/><text x="240" y="116" text-anchor="middle">followers</text><text x="240" y="148" text-anchor="middle" font-size="28" font-weight="bold" fill="#a855f7">4</text>
+<rect x="320" y="94" width="130" height="64" rx="16" fill="#ffe0ee"/><text x="385" y="116" text-anchor="middle">following</text><text x="385" y="148" text-anchor="middle" font-size="28" font-weight="bold" fill="#e0489a">5</text>
+<rect x="465" y="94" width="130" height="64" rx="16" fill="#f1e1ff"/><text x="530" y="116" text-anchor="middle">coding since</text><text x="530" y="148" text-anchor="middle" font-size="28" font-weight="bold" fill="#a855f7">2024</text></g>
+<text x="32" y="198" fill="#d6246e" font-size="16" font-style="italic">my favorite languages ♡</text>
+<g font-size="14" fill="#6b2a55">
+<text x="32" y="228">JavaScript</text><rect x="130" y="217" width="300" height="12" rx="6" fill="#ffe0ee"/><rect x="130" y="217" width="0" height="12" rx="6" fill="#ff6fa8"><animate attributeName="width" from="0" to="240" dur="1.6s" fill="freeze"/></rect>
+<text x="32" y="254">HTML</text><rect x="130" y="243" width="300" height="12" rx="6" fill="#ffe0ee"/><rect x="130" y="243" width="0" height="12" rx="6" fill="#ff9ec4"><animate attributeName="width" from="0" to="200" dur="1.8s" fill="freeze"/></rect>
+<text x="32" y="280">Python</text><rect x="130" y="269" width="300" height="12" rx="6" fill="#f1e1ff"/><rect x="130" y="269" width="0" height="12" rx="6" fill="#c084fc"><animate attributeName="width" from="0" to="140" dur="2s" fill="freeze"/></rect>
+<text x="32" y="306">TypeScript</text><rect x="130" y="295" width="300" height="12" rx="6" fill="#f1e1ff"/><rect x="130" y="295" width="0" height="12" rx="6" fill="#a855f7"><animate attributeName="width" from="0" to="60" dur="2.2s" fill="freeze"/></rect></g>
+<g transform="translate(640,100)" font-size="15" fill="#6b2a55"><text y="0" fill="#d6246e" font-size="17" font-style="italic" font-weight="bold">✦ featured projects ✦</text>
+<text y="34">🎀 Portfolio — my personal website</text><text y="64">🐾 Petoria</text><text y="94">📈 ScaleUp</text><text y="124">🌍 Gaia</text><text y="154">🛡️ CyberAware</text></g>
+<g transform="translate(905,50)"><path d="M0 14 C-28 -10 -12 -34 0 -16 C12 -34 28 -10 0 14Z" fill="#ff6fa8"><animateTransform attributeName="transform" type="scale" values="1;1.18;1" dur="1.4s" repeatCount="indefinite" additive="sum"/></path></g>
+<rect y="0" width="1000" height="46" fill="url(#sh)"><animate attributeName="y" values="-46;320;-46" dur="5s" repeatCount="indefinite"/></rect>
 </g>
-<rect x="1" y="1" width="998" height="298" rx="16" fill="none" stroke="#00f0ff" stroke-opacity=".5" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="316" rx="26" fill="none" stroke="#ff9ec4" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
 </svg>
