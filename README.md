@@ -29,9 +29,10 @@
 ## 🚀 Featured projects
 | Project | What it is |
 |---|---|
-| [**cyberaware**](https://github.com/Dina0charfi/cyberaware) | Cybersecurity awareness app: phishing, password security, data protection |
-| [**PortfolioDina**](https://github.com/Dina0charfi/PortfolioDina) | Personal site on my AI & tech journey |
-| [**maratechaurai**](https://github.com/Dina0charfi/maratechaurai) | Maratech hackathon project |
+| [**🐾 Petoria**](https://github.com/Dina0charfi/petoriaproject) | Petoria project, built as a web experience |
+| **📈 ScaleUp** | ScaleUp project |
+| [**🌍 Gaia**](https://github.com/Dina0charfi/gaia) | Gaia website, [live demo](https://gaia-two-silk.vercel.app) |
+| [**🛡️ CyberAware**](https://github.com/Dina0charfi/cyberaware) | Cybersecurity awareness app: phishing, password security, data protection |
 
 <div align="center">
 
