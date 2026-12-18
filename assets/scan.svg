@@ -17,7 +17,7 @@
 <text x="30" y="268">Python</text><rect x="130" y="258" width="300" height="10" rx="5" fill="#1b2150"/><rect x="130" y="258" width="0" height="10" rx="5" fill="#3d8bff"><animate attributeName="width" from="0" to="130" dur="2s" fill="freeze"/></rect>
 <text x="30" y="291">TypeScript</text></g>
 <g transform="translate(560,190)" font-size="13" fill="#9ffcff"><text y="0" fill="#00f0ff" font-size="14">FEATURED TARGETS</text>
-<text y="28">▸ cyberaware — phishing &amp; password security</text><text y="52">▸ PortfolioDina — personal site (TS)</text><text y="76">▸ maratechaurai — hackathon project</text><text y="100">▸ gaia / hackR — hackathon builds</text></g>
+<text y="28">▸ Petoria</text><text y="52">▸ ScaleUp</text><text y="76">▸ Gaia — live on Vercel</text><text y="100">▸ CyberAware — phishing &amp; password security</text></g>
 <g transform="translate(850,60)"><circle r="40" fill="none" stroke="#00f0ff" stroke-width="2"/><circle r="26" fill="none" stroke="#ff2bd6" stroke-dasharray="6 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></circle><circle r="5" fill="#39ff14"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle></g>
 <rect y="0" width="1000" height="40" fill="url(#sc)"><animate attributeName="y" values="-40;300;-40" dur="4s" repeatCount="indefinite"/></rect>
 </g>
