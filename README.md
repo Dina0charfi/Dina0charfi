@@ -9,22 +9,12 @@
 ## 🛰️ Profile scan
 <img src="assets/scan.svg" alt="profile scan" width="100%"/>
 
-## 🐍 Contribution graph (auto-updating, switch skins)
+## 🐍 Contribution snake
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dina0charfi/Dina0charfi/output/snake-neon.svg"/>
   <img alt="contribution snake" src="https://raw.githubusercontent.com/Dina0charfi/Dina0charfi/output/snake-light.svg"/>
 </picture>
-</div>
-
-> Skins available after the workflow runs: `snake-neon.svg` · `snake-light.svg` · `snake-dark.svg` — swap the filename in the URL above.
-
-## 📊 Live stats
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dina0charfi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e27&title_color=00f0ff&icon_color=ff2bd6"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dina0charfi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e27&title_color=00f0ff"/>
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dina0charfi&theme=tokyonight&hide_border=true&background=0a0e27&ring=ff2bd6&fire=00f0ff&currStreakLabel=00f0ff"/>
 </div>
 
 ## 🧰 Stack
